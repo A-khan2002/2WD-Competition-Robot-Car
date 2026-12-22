@@ -1,0 +1,12 @@
+.pio/
+build/
+*.bin
+*.elf
+*.hex
+secrets.h
+local_config.h
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
